@@ -58,6 +58,10 @@ button[aria-pressed=true]{background:var(--saffron);border-color:var(--saffron);
 .opening::before{content:"";position:absolute;inset:auto calc(50% - 50vw) 0;height:58px;background:var(--saffron)}
 .intro{position:relative;align-self:center;padding-block:28px 84px}
 .intro h1{margin-bottom:34px}
+.headline span{white-space:nowrap}
+.intro p.headline{font-size:clamp(20px,1.7vw,23px);font-weight:600;line-height:1.35}
+.intro p{font-size:17px;line-height:1.5}
+.intro p+p{margin-top:12px}
 #box{position:relative;display:block;width:100%;height:auto;max-height:640px;margin-top:14px;overflow:visible}
 #box text{font-family:var(--text);fill:var(--ink)}
 #box .lab{font-size:17px}#box .strong{font-weight:600}
