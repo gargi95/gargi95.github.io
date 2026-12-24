@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Gargi Gupta</title>
+<meta name="claude:search" content="Personal website of Gargi Gupta, a machine learning researcher in explainable AI. A black box opens to show the neural network inside, and the visitor asks it what, why, how and what if. Also covers experience, publications, blog posts and talks. Saffron and aubergine, large fat-face lettering. Portfolio, academic homepage, resume site.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Gargi Gupta, machine learning researcher in explainable AI, model evaluation and responsible AI, based in Boston.">
+<meta property="og:title" content="Gargi Gupta, machine learning researcher">
+<meta property="og:description" content="Open a black box and ask the neural network inside why it decided what it did.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23ffb31a' stroke='%2332123f' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%2332123f' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#about">Skip to about</a>
+<nav aria-label="Sections"><ul>
+  <li><a href="#top">Home</a></li>
+  <li><a href="#about">About</a></li>
+  <li><a href="#experience">Experience</a></li>
+  <li><a href="#projects">Projects</a></li>
+  <li><a href="#certificates">Certificates</a></li>
+  <li><a href="#publications">Publications</a></li>
+  <li><a href="#blog">Blog</a></li>
+  <li><a href="#talks">Talks</a></li>
+  <li><a href="#honors">Honors</a></li>
+  <li><a href="#volunteering">Volunteering</a></li>
+  <li><a href="#contact">Contact</a></li>
+</ul></nav>
+
+<main>
+<header class="top" id="top">
+  <div class="wrap opening">
+    <div class="intro">
+      <h1>Gargi<br>Gupta</h1>
+      <p>My doctoral research examined LSTM networks for univariate time-series classification: what their hidden states encode, and how faithfully post-hoc explanations reflect model behavior, from local feature attributions to global finite-state abstractions.</p>
+      <p>Machine learning researcher in explainable AI and model evaluation, based in Boston and interested in responsible AI.</p>
+    </div>
+    <svg id="box" viewBox="0 0 720 604" role="img" aria-label="A black box that opens to show the small neural network inside it"></svg>
+  </div>
+  <div class="night"><div class="wrap asking">
+    <div class="guide">
+      <p><b>What this shows.</b> Many AI models are black boxes: they give an answer but not the reason. This one predicts rain. Open it, and you see the small neural network inside. Each question is one way to explain its answer. Click one to ask it.</p>
+      <p><b>How to read it.</b> The bottom circles are the day's weather readings, and the top circle is the answer. For "Why?", a bigger circle mattered more: red pushes toward rain, white toward dry. For "How?", thicker lines mattered more.</p>
+    </div>
+    <div class="picks">
+      <button type="button" data-ask="what">What did it look at?</button>
+      <button type="button" data-ask="why">Why?</button>
+      <button type="button" data-ask="how">How?</button>
+      <button type="button" data-ask="whatif">What if?</button>
+      <button type="button" data-ask="trust">Can I trust that?</button>
+      <button type="button" id="newDay">Try another day</button>
+      <button type="button" id="tour">Pause</button>
+    </div>
+    <div id="answer"><h2 id="question"></h2><p id="reply"></p></div>
+    <p class="small">This is a real network with 9 hidden units, trained on made-up weather and running in your browser. "Why" uses Integrated Gradients, measured from a typical day. <a href="model/train.py">Read the training code</a></p>
+  </div></div>
+</header>
+
+<section class="band" id="about">
+  <div class="wrap about">
+    <div>
+      <h2>About</h2>
+      <p class="lead">A plausible explanation can still be wrong about the model. In my research I built explanations for deep networks, then measured how closely they followed the network they described.</p>
+      <p>From 2021 to 2026 I was a doctoral researcher at Technological University Dublin, working on LSTM models for time-series classification. Before and during that time I taught undergraduate computer science, and I interned at Shutterstock, where I analyzed how CLIP represents AI-generated images.</p>
+      <h3>Why responsible AI</h3>
+      <p>If an explanation doesn't match the model, it can't support an audit, an appeal or a safety decision. That is what draws me from explainability to responsible AI. I have checked CLIP features for protected attributes, <a href="https://aiireland.ie/2025/04/11/explainable-ai-and-the-eu-ai-act-unlocking-trust-and-compliance-before-its-too-late/">written about explainability and the EU AI Act</a>, and moderated a Women in AI Ireland and EY panel on balancing innovation and ethics.</p>
+    </div>
+    <dl>
+      <div><dt>Explainable AI</dt><dd>Saliency maps, Integrated Gradients, DeepLIFT SHAP, automaton extraction, global and local interpretability</dd></div>
+      <div><dt>Model evaluation</dt><dd>Experimental design, benchmarking, hyperparameter tuning, explanation fidelity</dd></div>
+      <div><dt>Machine learning</dt><dd>LSTM, GRU, CNN, CLIP, classification, clustering, feature engineering, time-series analysis</dd></div>
+      <div><dt>Programming</dt><dd>Python, PyTorch, Captum, scikit-learn, pandas, NumPy, Matplotlib, MATLAB</dd></div>
+      <div><dt>Remote sensing</dt><dd>Image analysis, SAR, ENVI, SNAP</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="band" id="experience" style="padding-top:0">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <ol class="path" id="path">
+      <li><span class="node"></span>
+        <p class="when">September 2021 to August 2026<span>Technological University Dublin, ML-Labs (Science Foundation Ireland Centre for Research Training in Machine Learning)</span></p>
+        <div><h3>Doctoral researcher, explainable and trustworthy AI</h3>
+        <ul>
+          <li>Conducted research in explainable AI, deep learning, time-series classification and model interpretability, focused on understanding and evaluating the decision behavior of LSTM models.</li>
+          <li>Designed, trained and evaluated LSTM time-series classifiers on real-world and synthetic data, including energy-demand and ECG datasets.</li>
+          <li>Investigated local post-hoc methods (Saliency Maps, Integrated Gradients and DeepLIFT SHAP) to identify the time steps behind individual predictions.</li>
+          <li>Applied perturbation-based fidelity evaluation to test whether explanations reflected model behavior, beyond looking plausible.</li>
+          <li>Proposed and evaluated a global post-hoc method using deterministic finite automata (DFA), combining Symbolic Aggregate Approximation (SAX), LSTM hidden-state extraction, k-means clustering and state-transition modeling.</li>
+          <li>Evaluated DFA&ndash;LSTM fidelity and the trade-offs between fidelity, interpretability, discretization and abstraction complexity.</li>
+          <li>Produced peer-reviewed research and conference work in explainable AI and neural-network interpretability.</li>
+        </ul>
+        </div></li>
+      <li><span class="node"></span>
+        <p class="when">September to December 2024<span>Technological University Dublin, part-time</span></p>
+        <div><h3>Teaching assistant</h3>
+        </div></li>
+      <li><span class="node"></span>
+        <p class="when">June to September 2023<span>Shutterstock, Dublin</span></p>
+        <div><h3>Data science intern</h3>
+        <p class="project">Project: explainability and representation analysis of CLIP for AI-generated images</p>
+        <ul>
+          <li>Investigated how CLIP encodes visual style, semantic information and potentially sensitive attributes across different stages of the model.</li>
+          <li>Curated and analyzed datasets from the Shutterstock AI-generated image catalog, covering styles such as cartoon, neon, watercolor, pencil sketch, oil painting and flat illustration, indoor and outdoor scenes, and properties such as color intensity, lighting, texture, blur and object position.</li>
+          <li>Conducted layer-wise analysis of how well different CLIP representations capture and distinguish visual style.</li>
+          <li>Applied feature extraction, clustering and quantitative evaluation to relate learned representations to known visual attributes.</li>
+          <li>Analyzed semantic and protected attributes to see whether useful style representations also encoded undesirable information, supporting bias-aware feature selection.</li>
+          <li>Compared AI-generated and natural images of similar style to look for systematic differences in CLIP representations.</li>
+        </ul>
+        </div></li>
+      <li><span class="node"></span>
+        <p class="when">August 2020 to August 2021<span>College of Engineering Roorkee, India, full-time</span></p>
+        <div><h3>Assistant professor</h3>
+        <ul>
+          <li>Taught undergraduate courses including Discrete Mathematics, Object-Oriented Programming, Python for Machine Learning and Computer Architecture, through lectures, tutorials and assessments.</li>
+          <li>Served as officer-in-charge of the Data Science Laboratory, supporting lab delivery, practical sessions and student projects.</li>
+          <li>Guided students in applying Python, machine learning concepts and problem-solving techniques through practical exercises and coursework.</li>
+          <li>Contributed to mentoring, assessment and academic coordination across computer science and engineering subjects.</li>
+        </ul>
+        </div></li>
+      <li><span class="node"></span>
+        <p class="when">January to August 2020<span>Indian Institute of Technology Roorkee</span></p>
+        <div><h3>Research intern</h3>
+        <p class="project">M.Tech. dissertation: PolSAR Texture Feature Analysis for Generalized Land Cover Classification, jointly supervised with Jaypee Institute of Information Technology</p>
+        <ul>
+          <li>Processed dual-polarization (VV/VH) Sentinel-1A C-band radar imagery with ENVI, SNAP and MATLAB to investigate six land cover classes.</li>
+          <li>Extracted gray-level co-occurrence matrix (GLCM) texture features and evaluated feature subsets with region-of-interest separability measures.</li>
+          <li>Benchmarked maximum likelihood classification (MLC), SVM and 1D CNN models. In thesis experiments, adding texture features raised overall MLC accuracy from 39.26% to 90.6%.</li>
+          <li>Compared feature combinations by overall accuracy, producer and user accuracies and Cohen's kappa, weighing performance against feature-set complexity.</li>
+        </ul>
+        </div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band fill" id="projects"><div class="wrap head"><h2>Projects</h2><div id="projectList"></div></div></section>
+<section class="band fill two" id="certificates"><div class="wrap head"><h2>Certificates</h2><div id="certificateList"></div></div></section>
+
+<section class="band" id="publications">
+  <div class="wrap">
+    <h2>Publications</h2>
+    <div class="pubs">
+      <h3>Journal and conference papers</h3>
+      <details open><summary><time>2024</time><b>A Global Post hoc XAI Method for Interpreting LSTM Using Deterministic Finite State Automata</b><i></i></summary>
+        <div class="more"><p>Gupta, G., Qureshi, M. A., Longo, L. AICS, CEUR Workshop Proceedings 3910, pages 26 to 38.</p><p>Reads an LSTM's hidden states as the states of an automaton.</p><p><a href="https://ceur-ws.org/Vol-3910/aics2024_p79.pdf">Read the paper (PDF)</a></p></div></details>
+      <details><summary><time>2023</time><b>Post hoc explanations for RNNs using state transition representations for time series data</b><i></i></summary>
+        <div class="more"><p>Gupta, G. World Conference on Explainable AI, Doctoral Consortium.</p><p><a href="https://ceur-ws.org/Vol-3554/paper40.pdf">Read the paper (PDF)</a></p></div></details>
+      <details><summary><time>2022</time><b>Climatic Classification of India for Building Design Using Data Analytics</b><i></i></summary>
+        <div class="more"><p>Jain, K., Gupta, G., Verma, K. K., Agarwal, A. National Academy Science Letters 45, pages 235 to 239.</p><p><a href="https://doi.org/10.1007/s40009-022-01109-7">View at the publisher</a></p></div></details>
+      <details><summary><time>2021</time><b>Performance Analysis of Machine Learning Classification Algorithms for Breast Cancer Diagnosis</b><i></i></summary>
+        <div class="more"><p>Gupta, G., Sharma, M., Choudhary, S., Pandey, K. IEEE ICRITO, pages 1 to 6.</p><p><a href="https://doi.org/10.1109/ICRITO51393.2021.9596230">View at the publisher</a></p></div></details>
+      <h3>Preprints and manuscripts</h3>
+      <details><summary><time>2022</time><b>A Machine Learning Approach to Digital Contact Tracing: TC4TL Challenge</b><i></i></summary>
+        <div class="more"><p>Singhal, B., Vorster, C., Meng, D., Gupta, G., Dunne, L., Germaine, M. arXiv preprint.</p><p><a href="https://doi.org/10.48550/arXiv.2203.04307">Read on arXiv</a></p></div></details>
+      <details><summary><time></time><b>Impact Analysis of COVID-19 Lockdown on Delhi Air Quality: Using Machine Learning and Data Analysis Techniques</b><i></i></summary>
+        <div class="more"><p>Gupta, G., Kumar, S. Manuscript.</p><p><a href="https://www.researchgate.net/publication/360890310">View on ResearchGate</a></p></div></details>
+      <details><summary><time></time><b>Processing and Analysis of Air Pollution Streaming Data: A Review</b><i></i></summary>
+        <div class="more"><p>Gupta, G., Kaur, P. Manuscript.</p><p><a href="https://www.researchgate.net/publication/355186307">View on ResearchGate</a></p></div></details>
+    </div>
+  </div>
+</section>
+
+<section class="band fill two" id="blog">
+  <div class="wrap">
+    <h2>Blog</h2>
+    <div class="blogs" id="blogList"></div>
+  </div>
+</section>
+
+<section class="band talks" id="talks">
+  <div class="wrap">
+    <h2>Talks and events</h2>
+    <ol>
+      <li><span>May 2025</span><div><h3>Interpreting the LSTMs using finite state automata for univariate time series data</h3><p>Flash talk (online), Exploring Interdisciplinary Frontiers, Selwyn College, University of Cambridge</p></div><a href="https://lnkd.in/p/gZQUd_ud">See the post</a></li>
+      <li><span>November 2024</span><div><h3>Balancing innovation and ethics in artificial intelligence</h3><p>Panel moderator and event organizer, Women in AI Ireland and EY, Dublin</p></div></li>
+      <li><span>November 2023</span><div><h3>Post hoc explanations for RNNs using state transition diagrams for time series data</h3><p>Poster, SFI and IRC Research Summit, Cork</p></div></li>
+      <li><span>June 2023</span><div><h3>In-depth Overview of Explainable AI Methods</h3><p>Guest speaker, PyLadies Dublin and DIGIT Game Studios</p></div><a href="https://www.youtube.com/watch?v=dtrcKr1MLR4&amp;t=402s">Watch the talk</a></li>
+      <li><span>November 2022</span><div><h3>Introduction to Explainable AI and Its Need</h3><p>Guest speaker, PyLadies Dublin and the Data Science Institute, University of Galway</p></div><a href="https://www.youtube.com/watch?v=EnYUgwWOj4M&amp;t=18s">Watch the talk</a></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band" id="education">
+  <div class="wrap pair">
+    <div><h2>Education</h2><ul>
+      <li><h3>M.Tech., Computer Science and Engineering</h3><ul class="points">
+        <li>Jaypee Institute of Information Technology, Noida, India</li>
+        <li>Gold medal</li>
+        <li>Dissertation: PolSAR Texture Feature Analysis for Generalized Land Cover Classification, jointly supervised with IIT Roorkee</li>
+      </ul></li>
+      <li><h3>B.Tech., Computer Science and Engineering</h3><ul class="points">
+        <li>DIT University, Dehradun, India</li>
+      </ul></li>
+    </ul></div>
+    <div id="honors"><h2>Honors and achievements</h2><ul>
+      <li><h3>Fully funded doctoral scholarship</h3><p>Science Foundation Ireland (SFI) Centre for Research Training in Machine Learning, ML-Labs, 2021</p></li>
+      <li><h3>Gold medal, M.Tech. in Computer Science and Engineering</h3><p>Jaypee Institute of Information Technology, 2020</p></li>
+      <li><h3>First prize, PhD bootcamp team project</h3><p>Machine learning for digital contact tracing (TC4TL Challenge). <a href="https://doi.org/10.48550/arXiv.2203.04307">Read the preprint</a></p></li>
+    </ul></div>
+  </div>
+</section>
+
+<section class="band fill two" id="volunteering">
+  <div class="wrap head">
+    <h2>Volunteer work</h2>
+    <ul class="items">
+      <li><h3>Women in AI Ireland</h3><p><b>Community communications volunteer.</b> Supported communications and engagement for the Women in AI Ireland community.</p><p><b>Panel moderator and event organizer, November 2024.</b> Organized and moderated a panel discussion with EY in Dublin on balancing innovation and ethics in artificial intelligence.</p></li>
+      <li><h3>ML-Labs Summer School</h3><p><b>Organizing committee member, 2022.</b> Co-organized a three-day summer school for 50 participants, coordinating speakers, event scheduling and venue arrangements.</p></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer class="band night" id="contact">
+  <div class="wrap reach">
+    <div>
+    <h2>Get in touch</h2>
+    <a class="mail" href="mailto:gargi9513@gmail.com">gargi9513@gmail.com</a>
+    <ul>
+      <li><a href="https://www.linkedin.com/in/gargi-gupta-025467108/">LinkedIn</a></li>
+      <li><a href="https://scholar.google.com/citations?user=qy6USUsAAAAJ&amp;hl=en">Google Scholar</a></li>
+      <li><a href="https://github.com/gargi95">GitHub</a></li>
+      <li><a href="https://thesaffronbridge.substack.com/">Substack</a></li>
+      <li><a href="https://www.instagram.com/spagetti_lad/">Instagram</a></li>
+    </ul>
+    </div>
+    <div class="photos">
+      <figure><img src="photos/gargi.jpg" width="800" height="1000" loading="lazy" alt="Gargi Gupta smiling in a beige trench coat beside the water at sunset"></figure>
+      <figure><img src="photos/aics-2024.jpg" width="1010" height="610" loading="lazy" alt="Gargi Gupta speaking at a lectern beside an AICS 2024 poster"><figcaption>Speaking at AICS 2024, University College Dublin</figcaption></figure>
+    </div>
+  </div>
+</footer>
+
+<script src="content.js"></script>
+<script src="model.js"></script>
+<script src="blackbox.js"></script>
+<script src="page.js"></script>
+</body>
+</html>
